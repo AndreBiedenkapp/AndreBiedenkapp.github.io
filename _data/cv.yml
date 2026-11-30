@@ -65,6 +65,9 @@
 - title: Experience
   type: time_table
   contents:
+    - title: Emmy-Noether Group Leader
+      year: SEPT 2026 - NOW
+      institution: Karlsruhe Institute of Technology (KIT), Insitute of Anthropomatics and Robotics
     - title: AutoML Conference Online Experience Chair
       year: 2023, 2024 & 2025
       institution: "<a href=\"https://2024.automl.cc/\">automl.cc</a>"
@@ -79,8 +82,10 @@
         - "Jointly with Alexander Tornede (until 2023), Theresa Eimer (since 2024) and Lennart Schäpermeier"
     - title: Scientific Researcher
       institution: Machine Learning Lab, University of Freiburg
-      year: 2017 - Now
-
+      year: 2017 - SEPT 2026
+      description:
+        - "2022 - 2026: Subgroup Leader"
+        - "2018 - 2022: PhD student"
     - title: Student Assistant
       institution: Machine Learning Lab, University of Freiburg
       year: 2015 - 2017
